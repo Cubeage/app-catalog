@@ -4,11 +4,11 @@
   "platform": {
     "android": {
       "id": "com.crazycube.hkmahjongtycoon.app",
-      "url": "https://play.google.com/store/apps/details?id=com.crazycube.hkmahjongtycoon.app",
+      "url": "https://play.google.com/store/apps/details?id=com.crazycube.hkmahjongtycoon.app"
     },
     "ios": {
       "id": "1478835027",
-      "url": "https://apps.apple.com/hk/app/%E9%A6%99%E6%B8%AF%E9%BA%BB%E5%B0%87%E5%A4%A7%E4%BA%A8-%E9%BA%BB%E9%9B%80%E4%BF%BE%E4%BD%A0%E7%8E%A9/id1478835027",
+      "url": "https://apps.apple.com/hk/app/%E9%A6%99%E6%B8%AF%E9%BA%BB%E5%B0%87%E5%A4%A7%E4%BA%A8-%E9%BA%BB%E9%9B%80%E4%BF%BE%E4%BD%A0%E7%8E%A9/id1478835027"
     }
   }  
 }]
